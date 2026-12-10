@@ -1,4 +1,5 @@
 # GAM102 First Project
+(Project is broken after copying over, but I don't have access to the original repo anymore. Gameplay video linked below is proof that is used to work, no changes to code have been made after that video was recorded.)
 
 ## GAMEPLAY VIDEO
 [Link to video](/GameplayVideo.webm)
