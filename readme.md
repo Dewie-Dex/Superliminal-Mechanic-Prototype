@@ -1,7 +1,7 @@
 # GAM102 First Project
 
 ## GAMEPLAY VIDEO
-[https://falmouthac-my.sharepoint.com/:f:/g/personal/tt324313_falmouth_ac_uk/EpsXALcuJYhGqOwT_XMMkx4Bo0CDVj1uCgP3sfsKwbJbmg?tdid=5a095715-77f6-4da6-8804-344963eb84c8](https://falmouthac-my.sharepoint.com/:v:/g/personal/tt324313_falmouth_ac_uk/IQBdS5H5t_MdQIVGLPcaIbTrAbLkd6OsvFqHTYnGC23zeY4?e=2C1XAX&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+[Link to video](/GameplayVideo.webm)
 
 ## Proposal
 In this project I will be making my version of the optical illusion mechanic from Superliminal. This mechanic will work like this: The player can move around and see the scene trough a first person camera. The player can click on objects to pick them up, making them float at the center of the camera, moving with the camera when the player turns using the mouse. The object will drop if the player lets go of the mouse button. If the player moves backwards or forwards, the scale of the object will increase or decrease in order to create the illusion of the object moving with the player. When the player drops the object, it remains at that adjusted scale, revealing the optical illusion to the player.
